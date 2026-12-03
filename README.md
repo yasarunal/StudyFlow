@@ -3,6 +3,25 @@
 
 **StudyFlow**, öğrencilerin derslerini, görevlerini ve çalışma süreçlerini tek bir masaüstü uygulaması üzerinden yönetmelerini sağlayan bir görev ve çalışma takip sistemidir.
 
+
+## 🖥️ Uygulamadan Görüntüler
+
+### Ana Sayfa – Dashboard
+
+![StudyFlow Dashboard](screenshots/dashboard.webp)
+
+### Derslerim – Course Management
+
+![StudyFlow Courses](screenshots/courses.webp)
+
+### Görevlerim – Task Management
+
+![StudyFlow Tasks](screenshots/tasks.webp)
+
+### İstatistikler – Statistics
+
+![StudyFlow Statistics](screenshots/statistics.webp)
+
 ## ✨ Özellikler
 
 - 📊 **Kontrol Paneli:** Toplam ders, görev, tamamlanan ve bekleyen görev istatistikleri.
