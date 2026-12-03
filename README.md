@@ -8,20 +8,19 @@
 
 ### Ana Sayfa – Dashboard
 
-![StudyFlow Dashboard](screenshots/dashboard.webp)
+![StudyFlow Dashboard](screenshots/dashboard.webp.png)
 
 ### Derslerim – Course Management
 
-![StudyFlow Courses](screenshots/courses.webp)
+![StudyFlow Courses](screenshots/courses.webp.png)
 
 ### Görevlerim – Task Management
 
-![StudyFlow Tasks](screenshots/tasks.webp)
+![StudyFlow Tasks](screenshots/tasks.webp.png)
 
 ### İstatistikler – Statistics
 
-![StudyFlow Statistics](screenshots/statistics.webp)
-
+![StudyFlow Statistics](screenshots/statistics.webp.png)
 ## ✨ Özellikler
 
 - 📊 **Kontrol Paneli:** Toplam ders, görev, tamamlanan ve bekleyen görev istatistikleri.
