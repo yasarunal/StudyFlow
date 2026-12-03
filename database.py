@@ -1,8 +1,24 @@
-
 import sqlite3
+import os
+import shutil
+from pathlib import Path
 
-DB_NAME = "studyflow.db"
+# Kullanıcıya özel uygulama veri klasörü
+APP_DATA_DIR = Path(os.getenv("APPDATA", Path.home())) / "StudyFlow"
 
+# Klasör yoksa oluştur
+APP_DATA_DIR.mkdir(parents=True, exist_ok=True)
+
+# Veritabanının yeni konumu
+DB_PATH = APP_DATA_DIR / "studyflow.db"
+
+# Eski veritabanını koru ve yeni konuma taşı
+OLD_DB_PATH = Path(__file__).resolve().parent / "studyflow.db"
+
+if OLD_DB_PATH.exists() and not DB_PATH.exists():
+    shutil.copy2(OLD_DB_PATH, DB_PATH)
+
+DB_NAME = str(DB_PATH)
 
 # Veritabanı ve tabloları oluşturma
 def create_table():
@@ -142,7 +158,7 @@ def complete_task(task_id):
         WHERE id = ?
     """, (task_id,))
 
-    print("GÖREV KONTROLÜ:", cursor.fetchone())
+  
 
     connection.close()
 

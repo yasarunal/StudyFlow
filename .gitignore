@@ -17,3 +17,13 @@ studyflow.db
 # Operating system
 .DS_Store
 Thumbs.db
+
+
+# Build files
+build/
+dist/
+*.spec
+*.exe
+
+# Temporary debug files
+StudyFlowDebug*
